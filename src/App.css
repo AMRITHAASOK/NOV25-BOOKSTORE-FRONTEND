@@ -1,0 +1,14 @@
+*{
+  font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #723d46;
+}
+p{
+   font-family: "Playwrite AU NSW", cursive;
+  font-optical-sizing: auto;
+ 
+}
+body{
+  background-color: #ffe1a8;
+}
